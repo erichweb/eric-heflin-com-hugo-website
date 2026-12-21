@@ -1,6 +1,6 @@
 ---
 title: "Priority Healthcare IT Security Changes for 2027"
-date: 2026-12-21T09:00:00-06:00
+date: 2026-12-21T00:10:00-06:00
 description: "Replace P-256 certificate chains before February 23, 2027; target hybrid TLS 1.3 deployment by end of Q1 2027; and prepare for post-quantum certificates by end of 2027."
 build:
   list: never
