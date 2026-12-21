@@ -2,8 +2,6 @@
 title: "About"
 date: 2024-08-17T23:26:21-05:00
 ---
-**WORKFLOW TEST — temp branch only:** if you can read this line on the preview homepage, the publish pipeline works end-to-end. ericheflin.com is unaffected; this line is removed before any merge to main.
-
 Hi!
 
 This is the personal web site of Eric Heflin. I'm glad you dropped by and I hope you find something valuable to you here!
