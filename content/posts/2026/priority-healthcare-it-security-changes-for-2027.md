@@ -22,6 +22,8 @@ On December 2, 2026, the U.S. government stated that AI companies had disclosed 
 
 I’ve drafted this advisory to offer a simple and sound path forward for healthcare organizations, given what is currently known and implied by these recent AI-driven cryptography activities. Please share this advisory with others as is indicated.
 
+![Figure: P-256 actions by CA — issuance stops, exceptions, and distrust deadlines (as of December 19, 2026)](/uploads/2026/p256-ca-actions-by-date.png)
+
 *Figure: P-256 actions by CA*
 
 My working conclusions (Bottom Line Up Front):
