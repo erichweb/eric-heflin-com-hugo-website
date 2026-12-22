@@ -1,1 +1,15 @@
-<sub>{{ .Inner }}</sub>
+{{- /* Endnote citation marker. Usage: {{< sub >}}1,2{{< /sub >}} (comma-separated numbers).
+Looks each number up in the page's own `endnotes` front-matter list and emits a
+hyperlink to that endnote (#fn-N) with the full citation as a native hover
+tooltip (title attribute). */ -}}
+{{- $data := .Page.Params.endnotes -}}
+{{- $page := .Page -}}
+{{- $nums := split (.Inner | default "") "," -}}
+{{- range $i, $num := $nums -}}
+{{- $num := trim $num " " -}}
+{{- if gt (len $num) 0 -}}
+{{- $e := index $data (sub (int $num) 1) -}}
+{{- if gt $i 0 -}},{{- end -}}
+{{- if $e -}}<a href="#fn-{{ $num }}" title="{{ $e | $page.RenderString | plainify }}"><sub>{{ $num }}</sub></a>{{- else -}}<sub>{{ $num }}</sub>{{- end -}}
+{{- end -}}
+{{- end -}}

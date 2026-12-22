@@ -5,6 +5,44 @@ description: "Replace P-256 certificate chains before February 23, 2027; target 
 build:
   list: never
   render: always
+endnotes:
+  - "Microsoft Trusted Root Program. (2026, December 4). *Announcements* - Microsoft to remove trust in ECDSA P-256 root certificates. **https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md** ✅"
+  - "Chrome Root Program. (2026, December). *Chrome will soon block certificate chains that include P-256 CA keys*. CCADB public list. **https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o** ✅"
+  - "Mozilla. (2026). *Accelerating Mozilla's post-quantum cryptography transition*. **https://blog.mozilla.org/en/mozilla/post-quantum-transition/** ✅"
+  - "Office of the National Cyber Director, National Security Agency, & Cybersecurity and Infrastructure Security Agency. (2026, December 2). *Joint statement on recent advances in cryptographic and cybersecurity capabilities*. **https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities** ✅ *(also at nsa.gov, Article 4662453)*"
+  - "Apple. (2026, December 10). *Apple Root Program Policy v2.1*. **https://github.com/apple/apple-root-program** ✅ - *§1.7.1: bars new subordinate CAs with P-256 keys (effective immediately); bars subscriber/precertificate P-256 signing from January 15, 2027.*"
+  - "The New York Times. (2026, December 9). *How an encryption breakthrough by A.I. ignited a race to protect the internet*. **https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.htm** ✅ - *confirmed by Professor Heflin, 2026-12-21 (the .htm extension; the .html variant and the earlier Dec 7 candidate URL did not retrieve).* The in-text date is corrected to December 9th, 2026 accordingly."
+  - "Cooley, D. (2022, April). *Commercial National Security Algorithm (CNSA) Suite profile for TLS and DTLS 1.2 and 1.3* (RFC 9151). National Security Agency. **https://www.rfc-editor.org/info/rfc9151** ✅ - *retrieved 2026-12-21; defines the CNSA 1.0 options: ECDSA/ECDH on P-384, RSA with 3072-bit or 4096-bit moduli.*"
+  - "Mozilla Bugzilla. (2026, December 10). *Google Trust Services: Status of the transition away from P-256 TLS CA keys* (Bug 2104141). **https://bugzilla.mozilla.org/show_bug.cgi?id=2104141** ✅ - *retrieved and re-verified 2026-12-21; the GTS plan and burndown table confirm P-256 issuance stops no later than January 11, 2027 (burndown: planned January 14) with revocation planned for March 15, 2027.*"
+  - "Adrian, D., Bhargavan, K., et al. (2015). *Imperfect forward secrecy: How Diffie-Hellman fails in practice* (the \"Logjam\" attack). **https://weakdh.org/** ✅"
+  - "CheckPostQuantum. (2026). *What is X25519MLKEM768*. **https://checkpostquantum.com/blog/what-is-x25519mlkem768** ✅"
+  - "Let's Encrypt. (2026, December 3). *Cryptographic algorithm plans and recommendations*. **https://letsencrypt.org/2026/12/03/crypto-algorithms/** ✅"
+  - "National Security Agency. (2026, December 2). *NSA advises immediate transition to post-quantum cryptography to protect national security systems* [Press release]. **https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/** ✅ - *retrieved via browser 2026-12-21 (direct fetch is bot-blocked); announces the advisory \"Immediate Actions to Push Toward Post-Quantum\" and urges National Security Systems owners to accelerate the post-quantum transition.*"
+  - "National Security Agency. (2026, December). *Immediate Actions to Push Toward Post-Quantum* [Cybersecurity advisory, 7 pp.]. **https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF** ✅ - *retrieved via browser 2026-12-21 (renders in the browser; plain fetch is bot-blocked); directs inventory of quantum-vulnerable cryptographic dependencies, TLS and trust/signing updates, and cryptographic agility.*"
+  - "National Institute of Standards and Technology. (2026, October 27). *Transition to post-quantum cryptography standards* (NIST IR 8547). **https://csrc.nist.gov/pubs/ir/8547/final** ✅"
+  - "National Institute of Standards and Technology. (2024, August 13). *Module-lattice-based key-encapsulation mechanism standard* (FIPS 203). **https://csrc.nist.gov/pubs/fips/203/final** ✅"
+  - "National Institute of Standards and Technology. (2024, August 13). *Module-lattice-based digital signature standard* (FIPS 204). **https://csrc.nist.gov/pubs/fips/204/final** ✅"
+  - "Cloudflare. (n.d.). *Post-quantum cryptography software support reference*. **https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/** ✅"
+  - "Cloud Security Alliance. (2026, December 5). *Chrome's P-256 CA distrust: Mapping the Web PKI's hidden dependencies*. **https://labs.cloudsecurityalliance.org/research/csa-research-note-chrome-p256-ca-distrust-pki-dependency-202** ✅"
+  - "Cloud Security Alliance. (n.d.). *PQC CISOs*. **https://cloudsecurityalliance.org/pqc-cisos** ✅"
+  - "Cloud Security Alliance. (2026, December 18). *NSPM-19: Cybersecurity vs. super intelligence*. **https://cloudsecurityalliance.org/blog/2026/12/18/nspm-19-accelerating-cybersecurity-in-the-era-of-super-intelligence** ✅"
+  - "Mozilla Bugzilla. (2026, December 10). *DigiCert: Status of the transition away from P-256 TLS CA keys* (Bug 2104140). **https://bugzilla.mozilla.org/show_bug.cgi?id=2104140** ✅"
+  - "Oracle. (2026, December 9). *Oracle Security blog*. **https://blogs.oracle.com/security/** ◑ - *cited by the advisory; the blog landing page was not independently verified beyond retrieval.*"
+  - "Google. (2026, December 10). *Post-quantum security on Android: From hardware to applications*. **https://blog.google/security/post-quantum-security-on-android/** ✅"
+  - "Mozilla. (2026, December 10). *Mozilla's PQ Transition and Intent to Distrust P-256 CA Certificates for TLS in Firefox on March 15, 2027*. dev-security-policy mailing list. **https://mail-archive.com/dev-security-policy@mozilla.org/msg02574.html** ✅"
+  - "Mozilla Bugzilla. (2026, December 11). *Amazon Trust Services: Status of the transition away from P-256 TLS CA keys* (Bug 2104139). **https://bugzilla.mozilla.org/show_bug.cgi?id=2104139** ✅"
+  - "Cloudflare. (2026, December 11). *Ahead of the deadline: how Cloudflare is upgrading your domain's cryptography*. **https://blog.cloudflare.com/pq-your-domain/** ✅"
+  - "Mozilla Bugzilla. (2026, December 10). *Sectigo: Status of the transition away from P-256 TLS CA keys* (Bug 2104145). **https://bugzilla.mozilla.org/show_bug.cgi?id=2104145** ✅"
+  - "Mozilla Bugzilla. (2026, December 10). *SSL.com: Status of the transition away from P-256 TLS CA keys* (Bug 2104147). **https://bugzilla.mozilla.org/show_bug.cgi?id=2104147** ✅"
+  - "Google Trust Services. (2026, December 16). *New default certificate chains for ECDSA and RSA*. **https://developers.google.com/public-key-infrastructure/updates/december2026-default-chains** ✅"
+  - "Sectigo. (2026, December 16). *Sectigo helps accelerate PQC readiness for all*. **https://www.sectigo.com/resource-library/sectigo-helps-accelerate-pqc-readiness-for-all** ✅"
+  - "Microsoft. (2026, December 18). *Microsoft responds to AI advances with an accelerated post-quantum cryptography timeline*. **https://news.microsoft.com/microsoft-responds/2026-12-18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline** ✅"
+  - "Amazon Web Services. (2026). *ACME certificate automation* - ECDSA P-256 certificate support is ending. **https://docs.aws.amazon.com/acm/latest/userguide/acm-acme.html** ✅"
+  - "Google Trust Services. (2026, December). *December 2026 - Issuing CA defaults and cryptographic updates*. **https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults** ✅ - *retrieved 2026-12-21; states GTS will revoke all P-256 intermediates on or before March 15, 2027.*"
+  - "LatticeScore. (n.d.). *Free post-quantum endpoint check*. **https://latticescore.com/check/** ✅"
+  - "CheckPostQuantum. (n.d.). *Post-quantum TLS checker*. **https://checkpostquantum.com/** ✅"
+  - "PQC Toolbox. (n.d.). *Website PQC & TLS checker*. **https://pqctoolbox.com/** ✅"
+
 ---
 Advisory: **Priority Healthcare IT Security Changes for 2027: AI-Driven Certificate and TLS Updates to Quantum-Resistant Cryptography**
 
@@ -23,7 +61,7 @@ I've drafted this advisory to offer a simple and sound path forward for healthca
 
 {{< lightbox src="/uploads/2026/p256-ca-actions-by-date.png" alt="Figure: P-256 CA actions by date - issuance stops, exceptions, and distrust deadlines (as of December 19, 2026)" id="fig-p256" >}}
 
-*Figure: P-256 CA actions by date - issuance stops, exceptions, and distrust deadlines (as of December 19, 2026). Chart created by the author with the assistance of Meta Muse AI.*
+*Figure: P-256 CA actions by date - issuance stops, exceptions, and distrust deadlines (as of December 19, 2026). Chart created by the author with the assistance of Meta Muse AI. (Click to enlarge)*
 
 ## My working conclusions (Bottom Line Up Front)
 
@@ -164,39 +202,4 @@ Sincerely, \
 
 ## Endnotes
 
-1. Microsoft Trusted Root Program. (2026, December 4). *Announcements* - Microsoft to remove trust in ECDSA P-256 root certificates. **https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md** ✅
-2. Chrome Root Program. (2026, December). *Chrome will soon block certificate chains that include P-256 CA keys*. CCADB public list. **https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o** ✅
-3. Mozilla. (2026). *Accelerating Mozilla's post-quantum cryptography transition*. **https://blog.mozilla.org/en/mozilla/post-quantum-transition/** ✅
-4. Office of the National Cyber Director, National Security Agency, & Cybersecurity and Infrastructure Security Agency. (2026, December 2). *Joint statement on recent advances in cryptographic and cybersecurity capabilities*. **https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities** ✅ *(also at nsa.gov, Article 4662453)*
-5. Apple. (2026, December 10). *Apple Root Program Policy v2.1*. **https://github.com/apple/apple-root-program** ✅ - *§1.7.1: bars new subordinate CAs with P-256 keys (effective immediately); bars subscriber/precertificate P-256 signing from January 15, 2027.*
-6. The New York Times. (2026, December 9). *How an encryption breakthrough by A.I. ignited a race to protect the internet*. **https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.htm** ✅ - *confirmed by Professor Heflin, 2026-12-21 (the .htm extension; the .html variant and the earlier Dec 7 candidate URL did not retrieve).* The in-text date is corrected to December 9th, 2026 accordingly.
-7. Cooley, D. (2022, April). *Commercial National Security Algorithm (CNSA) Suite profile for TLS and DTLS 1.2 and 1.3* (RFC 9151). National Security Agency. **https://www.rfc-editor.org/info/rfc9151** ✅ - *retrieved 2026-12-21; defines the CNSA 1.0 options: ECDSA/ECDH on P-384, RSA with 3072-bit or 4096-bit moduli.*
-8. Mozilla Bugzilla. (2026, December 10). *Google Trust Services: Status of the transition away from P-256 TLS CA keys* (Bug 2104141). **https://bugzilla.mozilla.org/show_bug.cgi?id=2104141** ✅ - *retrieved and re-verified 2026-12-21; the GTS plan and burndown table confirm P-256 issuance stops no later than January 11, 2027 (burndown: planned January 14) with revocation planned for March 15, 2027.*
-9. Adrian, D., Bhargavan, K., et al. (2015). *Imperfect forward secrecy: How Diffie-Hellman fails in practice* (the "Logjam" attack). **https://weakdh.org/** ✅
-10. CheckPostQuantum. (2026). *What is X25519MLKEM768*. **https://checkpostquantum.com/blog/what-is-x25519mlkem768** ✅
-11. Let's Encrypt. (2026, December 3). *Cryptographic algorithm plans and recommendations*. **https://letsencrypt.org/2026/12/03/crypto-algorithms/** ✅
-12. National Security Agency. (2026, December 2). *NSA advises immediate transition to post-quantum cryptography to protect national security systems* [Press release]. **https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/** ✅ - *retrieved via browser 2026-12-21 (direct fetch is bot-blocked); announces the advisory "Immediate Actions to Push Toward Post-Quantum" and urges National Security Systems owners to accelerate the post-quantum transition.*
-13. National Security Agency. (2026, December). *Immediate Actions to Push Toward Post-Quantum* [Cybersecurity advisory, 7 pp.]. **https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF** ✅ - *retrieved via browser 2026-12-21 (renders in the browser; plain fetch is bot-blocked); directs inventory of quantum-vulnerable cryptographic dependencies, TLS and trust/signing updates, and cryptographic agility.*
-14. National Institute of Standards and Technology. (2026, October 27). *Transition to post-quantum cryptography standards* (NIST IR 8547). **https://csrc.nist.gov/pubs/ir/8547/final** ✅
-15. National Institute of Standards and Technology. (2024, August 13). *Module-lattice-based key-encapsulation mechanism standard* (FIPS 203). **https://csrc.nist.gov/pubs/fips/203/final** ✅
-16. National Institute of Standards and Technology. (2024, August 13). *Module-lattice-based digital signature standard* (FIPS 204). **https://csrc.nist.gov/pubs/fips/204/final** ✅
-17. Cloudflare. (n.d.). *Post-quantum cryptography software support reference*. **https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/** ✅
-18. Cloud Security Alliance. (2026, December 5). *Chrome's P-256 CA distrust: Mapping the Web PKI's hidden dependencies*. **https://labs.cloudsecurityalliance.org/research/csa-research-note-chrome-p256-ca-distrust-pki-dependency-202** ✅
-19. Cloud Security Alliance. (n.d.). *PQC CISOs*. **https://cloudsecurityalliance.org/pqc-cisos** ✅
-20. Cloud Security Alliance. (2026, December 18). *NSPM-19: Cybersecurity vs. super intelligence*. **https://cloudsecurityalliance.org/blog/2026/12/18/nspm-19-accelerating-cybersecurity-in-the-era-of-super-intelligence** ✅
-21. Mozilla Bugzilla. (2026, December 10). *DigiCert: Status of the transition away from P-256 TLS CA keys* (Bug 2104140). **https://bugzilla.mozilla.org/show_bug.cgi?id=2104140** ✅
-22. Oracle. (2026, December 9). *Oracle Security blog*. **https://blogs.oracle.com/security/** ◑ - *cited by the advisory; the blog landing page was not independently verified beyond retrieval.*
-23. Google. (2026, December 10). *Post-quantum security on Android: From hardware to applications*. **https://blog.google/security/post-quantum-security-on-android/** ✅
-24. Mozilla. (2026, December 10). *Mozilla's PQ Transition and Intent to Distrust P-256 CA Certificates for TLS in Firefox on March 15, 2027*. dev-security-policy mailing list. **https://mail-archive.com/dev-security-policy@mozilla.org/msg02574.html** ✅
-25. Mozilla Bugzilla. (2026, December 11). *Amazon Trust Services: Status of the transition away from P-256 TLS CA keys* (Bug 2104139). **https://bugzilla.mozilla.org/show_bug.cgi?id=2104139** ✅
-26. Cloudflare. (2026, December 11). *Ahead of the deadline: how Cloudflare is upgrading your domain's cryptography*. **https://blog.cloudflare.com/pq-your-domain/** ✅
-27. Mozilla Bugzilla. (2026, December 10). *Sectigo: Status of the transition away from P-256 TLS CA keys* (Bug 2104145). **https://bugzilla.mozilla.org/show_bug.cgi?id=2104145** ✅
-28. Mozilla Bugzilla. (2026, December 10). *SSL.com: Status of the transition away from P-256 TLS CA keys* (Bug 2104147). **https://bugzilla.mozilla.org/show_bug.cgi?id=2104147** ✅
-29. Google Trust Services. (2026, December 16). *New default certificate chains for ECDSA and RSA*. **https://developers.google.com/public-key-infrastructure/updates/december2026-default-chains** ✅
-30. Sectigo. (2026, December 16). *Sectigo helps accelerate PQC readiness for all*. **https://www.sectigo.com/resource-library/sectigo-helps-accelerate-pqc-readiness-for-all** ✅
-31. Microsoft. (2026, December 18). *Microsoft responds to AI advances with an accelerated post-quantum cryptography timeline*. **https://news.microsoft.com/microsoft-responds/2026-12-18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline** ✅
-32. Amazon Web Services. (2026). *ACME certificate automation* - ECDSA P-256 certificate support is ending. **https://docs.aws.amazon.com/acm/latest/userguide/acm-acme.html** ✅
-33. Google Trust Services. (2026, December). *December 2026 - Issuing CA defaults and cryptographic updates*. **https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults** ✅ - *retrieved 2026-12-21; states GTS will revoke all P-256 intermediates on or before March 15, 2027.*
-34. LatticeScore. (n.d.). *Free post-quantum endpoint check*. **https://latticescore.com/check/** ✅
-35. CheckPostQuantum. (n.d.). *Post-quantum TLS checker*. **https://checkpostquantum.com/** ✅
-36. PQC Toolbox. (n.d.). *Website PQC & TLS checker*. **https://pqctoolbox.com/** ✅
+{{< endnotes >}}

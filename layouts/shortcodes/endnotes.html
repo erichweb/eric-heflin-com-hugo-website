@@ -1,0 +1,11 @@
+{{- /* Renders the endnote list from the page's own `endnotes` front-matter list,
+with ids (#fn-N) that the `sub` citation markers link to. Also carries the
+one-time CSS for the markers. */ -}}
+{{- $params := .Page.Params -}}
+{{- $page := .Page -}}
+<style>sub a{text-decoration:none;color:inherit}sub a:hover{text-decoration:underline}ol.endnotes li p{margin:0}</style>
+<ol class="endnotes">
+{{- range $i, $e := $params.endnotes -}}
+<li id="fn-{{ add $i 1 }}">{{ $e | $page.RenderString }}</li>
+{{- end -}}
+</ol>
