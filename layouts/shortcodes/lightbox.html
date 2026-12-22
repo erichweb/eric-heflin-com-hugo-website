@@ -1,0 +1,24 @@
+{{- /* Lightbox figure: click the image to open a full-size overlay on the same page.
+Pure CSS via the :target selector - no JavaScript, no external requests, no libraries.
+Usage: {{< lightbox src="/uploads/2026/file.png" alt="Alt text" id="fig-unique" >}}
+The id must be unique per page when the shortcode is used more than once.
+The overlay closes with the X button, by clicking the enlarged image, or with the browser Back button. */ -}}
+{{ $src := .Get "src" }}
+{{ $alt := .Get "alt" }}
+{{ $id := .Get "id" | default "figure" }}
+<div class="figbox" id="{{ $id }}-thumb">
+<a href="#{{ $id }}" aria-label="Enlarge this figure"><img src="{{ $src }}" alt="{{ $alt }}"></a>
+</div>
+<div class="figbox-overlay" id="{{ $id }}" role="dialog" aria-modal="true" aria-label="Enlarged figure" tabindex="-1">
+<a class="figbox-close" href="#{{ $id }}-thumb" aria-label="Close enlarged figure">&#10005;</a>
+<a class="figbox-frame" href="#{{ $id }}-thumb" aria-label="Close enlarged figure"><img src="{{ $src }}" alt="{{ $alt }}"></a>
+</div>
+<style>
+.figbox{margin:1.5rem 0;text-align:center}
+.figbox img{max-width:100%;height:auto;border:1px solid #ccc;cursor:zoom-in}
+.figbox-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.85);z-index:9999;padding:2rem;box-sizing:border-box}
+.figbox-overlay:target{display:flex;align-items:center;justify-content:center}
+.figbox-frame{display:flex;align-items:center;justify-content:center;max-width:100%}
+.figbox-frame img{max-width:96vw;max-height:92vh;width:auto;height:auto;border:none}
+.figbox-close{position:fixed;top:.75rem;right:1.25rem;color:#fff;font-size:1.7rem;line-height:1;text-decoration:none;font-family:sans-serif}
+</style>
